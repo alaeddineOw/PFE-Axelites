@@ -1,0 +1,16 @@
+{
+  "FEATURES": [
+    "qty_sold",
+    "unit_price_ht",
+    "num_warehouses",
+    "month",
+    "day_of_week",
+    "day_of_month",
+    "quarter",
+    "week_of_year",
+    "is_weekend"
+  ],
+  "FORECAST_HORIZON": 7,
+  "SEQUENCE_LENGTH": 12,
+  "SAFETY_STOCK_RATIO": 0.2
+}

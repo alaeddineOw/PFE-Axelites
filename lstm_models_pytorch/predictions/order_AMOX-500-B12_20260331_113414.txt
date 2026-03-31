@@ -1,0 +1,31 @@
+
+============================================================
+RAPPORT DE COMMANDE - AMOX-500-B12
+============================================================
+Date: 2026-03-31 11:34:14
+============================================================
+
+[PRÉVISIONS] Ventes sur 7 jours:
+   2026-04-01 (Wednesday): 101.1 unités 🌸
+   2026-04-02 (Thursday): 103.6 unités 🌸
+   2026-04-03 (Friday): 107.7 unités 🌸
+   2026-04-04 (Saturday): 107.1 unités 🌸
+   2026-04-05 (Sunday): 104.5 unités 🌸
+   2026-04-06 (Monday): 106.3 unités 🌸
+   2026-04-07 (Tuesday): 98.9 unités 🌸
+
+   TOTAL: 729 unités
+
+[CALCUL] Quantité à commander:
+   Stock actuel:              40 unités
+   Ventes horizon (7j):       729 unités
+   Ventes délai livraison:    312 unités
+   Marge sécurité (20%):      208 unités
+   ────────────────────────────────────────
+   BESOIN TOTAL:              1250 unités
+
+============================================================
+[COMMANDE] QUANTITÉ À COMMANDER: 1210 unités
+============================================================
+
+📦 RECOMMANDER
